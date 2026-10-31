@@ -1,0 +1,2 @@
+- **Private Vote Delegation**
+- Designed in [this paper here](https://arxiv.org/abs/2501.05626)

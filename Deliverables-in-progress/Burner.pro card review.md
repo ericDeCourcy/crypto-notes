@@ -1,0 +1,26 @@
+- Linking can be done through the package
+	- if you fail to connect, make sure you're waiting a few seconds and ideally not moving
+	- my "silicone-ish" phone case helped the burner not slip when linking
+	- Directionality seems specific as you link it, be sure to use the "front" of the wrapper if you use it while still wrapped
+	- If you fail with linking, try, try again. I found that once i got the direction correct, it worked almost every time.
+- Option to setup an ENS name
+- I chose an brnr.ens name. It seems helpful for wallet tracking. 
+- whole process is pretty seemless for sending and recieving
+- they use a webpage as the wallet frontend, so no need to download an app or create an account. Worked fine on my device. #TODO reveal device specs?
+	- However, note that your visits to the burner site can be tracked by an isp
+- You'll need to create a pin for sending assets. Remember this pin, it is validated by the burner later on
+	- #TODO can you change pin?
+- aluminum foil works well for blocking
+- There is no seed phrase, right? How can i restore a burner if i lose the card? Am i just fucked? #TODO
+	- #TODO apparently burner has a feature to see if a card has been duplicated, double check this info
+- #TODO apparently the burner locks after 20 failed attempts... is this true?
+# TODOs
+- #TODO decide whether or not to share
+- #TODO does opening the package... do something bad?
+	- Cant imagine it does
+- Send funds off of wallet too
+- #TODO get screenshots off of phone
+- #TODO use their apps
+	- #TODO card duplicator
+- [[NFP_28]]
+- #TODO find the source code for BurnerOs

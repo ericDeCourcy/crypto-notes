@@ -1,0 +1,3 @@
+- tier.xyz
+- Project led bey Anton Bukov who founded 1inch
+- *"Most limits in the programmable economy are design choices. We commit to building second tier architectures that turn the economically possible into the technically accessible"*

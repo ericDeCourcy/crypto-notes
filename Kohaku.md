@@ -1,0 +1,2 @@
+- Kohaku is a set of tools, including an SDK, which allows wallet devs to integrate privacy features
+- 

@@ -46,3 +46,4 @@ _GDPR is "General Data Protection Regulation" and applies to European companies.
 		- #TODO timestamps! Hmmmm how much of a requirement is this? This is interesting and may mean we need time-delaying mixers or something
 	- KYC/AML data (names, addresses or other ID info)
 - GDPR has a specified "right to be forgotten" which conflicts with immutable information
+- Described by a lawyer as "keeping as minimal data as possible" and "anonymizing data as much as possible"

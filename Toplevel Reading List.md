@@ -32,6 +32,7 @@
  - [ ] Railgun docs - https://docs.railgun.org/wiki
 	 - apparently theres a page in here about how to use railgun in a privacy preserving way. since there are potential gotchas and footguns and such
 	 - "RAILGUN is code that exists on every Ethereum node. It's a privacy system built directly on-chain for Ethereum, BSC, Polygon, and Arbitrum. It uses Zero-Knowledge (ZK) cryptography to enable private use of smart contracts and DeFi, all without leaving the security of the user’s preferred chain. The RAILGUN code has no owner. Interactions on your chain of choice are made private."
+	 - check out RAILBSC and RAILPOLY
  - [ ] [Kendrick of (kndrck.co) made a tx decoder](https://kndrck.co/posts/miao-evm-tx-decoder/)
 	 - go check it out maybe
 		 - [[Handy Tools]] #TODO move to here if it works
@@ -67,6 +68,47 @@
 - [ ] https://en.wikipedia.org/wiki/Emergence
 	- [ ] Go down the rabbit hole and click some links relating to complex systems
 - [ ] Go check out Octra (followed on twitter)
+- [ ] https://github.com/shafu0x/awesome-smart-contracts
+- [ ] Stablechain - from Tether https://www.stable.xyz/
+- [ ] https://cryptofinally.io/high-tvl-yield
+	- CryptoFinally defi hub
+- "It's worth being aware that the pixels may also hold data that can identify the specific camera that was used to take the picture. There is often imperceptible (to the naked eye) noise in photos introduced by slight flaws in the image sensor and these can form a kind of "fingerprint" for the camera. It's possible to determine that two photos were taken with the same camera, or if the camera is seized it can be proven it was used to take a specific photo. There are tools to mitigate this by randomising the noise in a digital image. Consider whether you need to factor this in to your threat model."
+	- https://www.reddit.com/r/explainitpeter/comments/1vbi3tt/comment/p0tryqy/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+- `ffmpeg -i input.jpg -map_metadata-1 output.jpg` 
+	- research what this does lol
+	- Also from [same reddit thread](https://www.reddit.com/r/explainitpeter/comments/1vbi3tt/comment/p0tryqy/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button) 
+- [this comment too about `exiftool` not being good enough](https://www.reddit.com/r/explainitpeter/comments/1vbi3tt/comment/p0vxa77/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
+```
+		**Important note**: exiftool isn't 100% failsafe to use for stripping metadata.  
+		_(Hello to that forensic expert who had to admit that he was wrong and i was right. 😉)_  
+		And i wouldn't trust FFmpeg or any other online tool for this either.
+		
+		If you are a software guy, you can easily do it better yourself:  
+		- Open the image using a media library  
+		- Create a new image with the same width and height. (Bonus points: resize/crop/censor)  
+		- Loop over every pixel and copy it's red, green and blue values and add some noise*.  
+		- Save the new image somewhere else.
+		
+		That is the only way to be absolutely certain you removed all non-watermark metadata.  
+		However, there may still be some visible (or invisible) watermarks inside the image.  
+		And the image's perceptual hash is likely unchanged as well, it can still track the image.  
+		_Bypassing things like PhotoDNA takes an extra step i won't go in to._
+		
+		I created an .exe that shreds metadata for myself.  
+		Whenever i take a photo and want to send it to some sketchy "friends", i use it.  
+		You can never be too careful, especially not when it comes to cybersecurity.
+		
+		* For adding noise, a random number between -5 and 10 is probably decent.  
+		If you want to be fancy, you can use advanced noise patterns, but it might create artifacts.  
+		Final hint: Don't forget to clamp between 0 and 255. 🙃
+```
+- echalote - send wallet traffic via tor 
+- [ ] [How to generate BIP-39 seed phrases with a deck of cards](https://jimbojw.github.io/seed-picker-solitaire/seed-picker-solitaire.pdf) 
+- [ ] [Ethskills](https://ethskills.com/) 
+- [ ] DUCAT - monero p2p commerce protocol - https://github.com/karazajac/ducat
+- [ ] https://ratspeak.org/ - decentralized mesh network / encrypted messaging / there's a token
+- [ ] Privacypack.org 
+
 ### Open Questions
 - [ ] What is Ether.fi?
 	- [ ] How do the tokenomics of ether.fi work?
