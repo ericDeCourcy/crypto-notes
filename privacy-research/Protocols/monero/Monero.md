@@ -29,6 +29,7 @@ The purpose of Jamtis is to provide forward secrecy against a QEA even if a wall
 ``` 
 
 # Community
+
 ## Chats 
 - libera chat is where monero research lab meets 
 	- https://web.libera.chat/ - browser client for IRC
@@ -43,14 +44,23 @@ The purpose of Jamtis is to provide forward secrecy against a QEA even if a wall
 - You can sign up for the [announcement listserv](https://lists.getmonero.org/) 
 	- #TODO does this link still work? Its from the `monero-project/monero` Github repo README. But it wasn't loading for me. Got a 504 timeout
 
-## Githubs and such
+## Github Repos
 - [monero protocol github](https://github.com/monero-project/monero) 
 - [monero "meta" github](https://github.com/monero-project/meta/issues)
 	- This has info about the monero research lab meetings and stuff
 - [monero research lab github](https://github.com/monero-project/research-lab/)
+
+## Resources
+- [Moneropedia](https://beta.getmonero.org/resources/moneropedia/curve-trees/) appears as a WIP - for example the linked article is just filled with filler text as of Nov 9 2026
 
 ## Contributing
 - There's a push for translating the monero CLI wallet into different languages
 	- https://translate.getmonero.org/projects/monero/cli-wallet/
 	- #TODO does this link work? Got a 502 error. Is from the `monero-project/monero` README
 - As of may 13 2026, Coverage is only at 33% on the `monero-project/monero` repo. This could likely be improved
+
+# Extensions and other projects
+- Haveno #TODO 
+
+# Wallets
+- [[Cake Wallet]] 

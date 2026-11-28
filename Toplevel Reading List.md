@@ -108,6 +108,7 @@
 - [ ] DUCAT - monero p2p commerce protocol - https://github.com/karazajac/ducat
 - [ ] https://ratspeak.org/ - decentralized mesh network / encrypted messaging / there's a token
 - [ ] Privacypack.org 
+- [ ] QubesOS
 
 ### Open Questions
 - [ ] What is Ether.fi?

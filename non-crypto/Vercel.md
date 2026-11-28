@@ -1,3 +1,0 @@
-- Vercel first looks for a `package.json`
-- It also looks for React, Next, Vite frameworks
-- 

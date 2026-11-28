@@ -1,0 +1,13 @@
+### TODOs
+- [ ] Build the oracle for pricing
+	- [ ] Ideally, add two or three sources
+		- [ ] Build own-self coingecko price delivery method
+	- **DONE** Dia oracle built
+- [ ] Test oracle for accuracy over at least 2 week period
+	- [ ] Oracle can compare to coingecko prices or something
+- [ ] Build out functional v1 using microstable
+	- [ ] Needs caps
+	- [ ] initially limit total supply to something reasonable like 100 sXMR
+- [ ] Build out infrastructure around microstable contracts
+- [ ] Build frontend for ease of use
+- [ ] slowly increase cap as we ensure long-term safety. Make a cap-increase plan
