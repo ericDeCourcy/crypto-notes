@@ -28,6 +28,29 @@ However, if a QEA learns just one wallet address, they can deanonymize a large p
 The purpose of Jamtis is to provide forward secrecy against a QEA even if a wallet address is publicly known or under a stronger assumption that the address-generator wallet tier is leaked.
 ``` 
 
+# Security Concerns
+## Privacy
+Privacy is not a binary, it is a spectrum. With that in mind, how private is monero truly?
+
+### Information leak sources
+*From "breaking monero":*
+- mining pool operators leak massive amounts of data to the clearnet, in terms of what payments they are sending out and what addresses they are interacting with
+- Remote nodes can do this sneaky thing where they send you invalid transactions as if they were valid, and they see how your wallet or daemon responds
+	- #TODO how does this work exactly? Rewatch this episode
+- Remote nodes can log IPs
+- Different wallet implementations can behave differently, and this can narrow the set of parties associated with a transaction/address etc
+
+## FCMP
+*See [[FCMP]]*
+Full chain membership proofs will eliminate certain forms of statistical analysis that monero is still vulnerable to now with [[Ring Signatures]]. 
+
+However, there is the issue of correct implementation. We should therefore watch FCMP development closely. If FCMP is implemented incorrectly, it could  be disastrous for both the privacy and monetary properties of monero.
+
+[Github Gist: *Post-Quantum Turnstile Design for Carrot/FCMP++ Enotes*](https://gist.github.com/jeffro256/146bfd5306ea3a8a2a0ea4d660cd2243) 
+
+
+## Information Leaks
+
 # Community
 
 ## Chats 
@@ -39,7 +62,11 @@ The purpose of Jamtis is to provide forward secrecy against a QEA even if a wall
 		- `#monero-dev`
 - #TODO there's also a matrix chat
 	- https://matrix.to/#/#monero-research-lab:monero.social?via=matrix.org&via=monero.social
-
+- Monero work groups
+	- https://www.getmonero.org/community/workgroups/
+- Monero.space
+	- The calendar there appears to be dead #TODO reach out to them about this
+	- The [monero.space forum](https://forum.monero.space/) seems to be alive but not have a lot of usage
 ## Announcements 
 - You can sign up for the [announcement listserv](https://lists.getmonero.org/) 
 	- #TODO does this link still work? Its from the `monero-project/monero` Github repo README. But it wasn't loading for me. Got a 504 timeout
@@ -64,3 +91,17 @@ The purpose of Jamtis is to provide forward secrecy against a QEA even if a wall
 
 # Wallets
 - [[Cake Wallet]] 
+
+# Open Questions
+- [ ] What resources are out there for tracking monero statistics? For example
+	- [ ] What volume is trading on different exchanges for monero?
+	- [ ] How do we actually understand whats going on onchain
+	- [ ] Who controls various miners and hashrate?
+	- The idea with this question is that monero is a blackbox - what can we do to get glimpses inside of it?
+
+# Reading List
+
+- [ ] https://github.com/1OF1Research/monero-ban-list-adoption
+- [ ] 
+# Further Work
+[[NFP_35]] 

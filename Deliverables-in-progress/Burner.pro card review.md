@@ -15,7 +15,6 @@
 	- #TODO apparently burner has a feature to see if a card has been duplicated, double check this info
 - #TODO apparently the burner locks after 20 failed attempts... is this true?
 # TODOs
-- #TODO decide whether or not to share
 - #TODO does opening the package... do something bad?
 	- Cant imagine it does
 - Send funds off of wallet too

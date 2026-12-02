@@ -1,8 +1,6 @@
 
 For next build phase:
-- good review for homestay in alleppy 
 - add "scam radar" to list of potential deliverables. See if something like this already exists
-- contact the christville homestay and let them know the taxi driver attempted to scam me
 - add to India travel report to beware of scammers and always contact reputable companies via Google reviews
 - consider Google review of scam operator. Don't use real name
 - add to India list "signs of scams"

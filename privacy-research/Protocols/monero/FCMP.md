@@ -46,5 +46,6 @@ As of Nov 27, 2026, there is the Beta v3 Stressnet where FCMP is being tested. B
 # See also
 [[Seraphis]] 
 [[Carrot]] 
+[[Monero]] 
 # Links
 - [*Full-Chain Membership Proofs Development* by Luke "Kayaba" Parker, April 27, 2024 - getmonero.org](https://www.getmonero.org/2024/04/27/fcmps.html) 
