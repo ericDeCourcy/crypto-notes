@@ -13,4 +13,4 @@
 - Here's an example iNFT - https://chainscan.0g.ai/nft/0xd2CDaaAC19695EF960BCf0176C894E7ccE968B19/125
 
 ### Links
-- [[iNFT]] 
+- [[EIP-7857 - iNFT]] 
