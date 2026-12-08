@@ -42,7 +42,7 @@ Lets list 10 of the coolest things i learned at devcon
 5. Freedom browser
 6. Paid ZEC shills were out and about
 
-- [ ] Check out [[Devcon IIX - Mumbai]] for refresher
+- [ ] Check out [[Devcon VIII - Mumbai]] for refresher
 - [ ] Check out the talk recordings on youtube.
 	- [ ] Go over the list of titles and get some vibes for what the big narratives were
 

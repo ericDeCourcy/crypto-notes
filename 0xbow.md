@@ -1,4 +1,8 @@
-*[[Oxbow]] redirects here*
+---
+aliases:
+  - Oxbow
+---
+*[[Oxbow]] (spelled with letter `O` rather than number `zero`) redirects here*
 
 - can reject deposits after the fact (via governance? #TODO)
 	- when other users withdraw, they still can by proving they are not part of the bad-guy-set

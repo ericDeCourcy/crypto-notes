@@ -1,7 +1,7 @@
 Seraphis a privacy-focused transaction protocol that doesn't specify concrete algorithms.
 
 # Larger Rings
-Seraphis enables larger ring sizes than RingCT (currently used by Monero and sets ring size to 16 #TODO double check this)
+Seraphis enables larger ring sizes than RingCT. Monero rings are fixed at size 16 since August 2022.
 
 #TODO how large can the rings be? Infinite? Entire chain dataset size?
 

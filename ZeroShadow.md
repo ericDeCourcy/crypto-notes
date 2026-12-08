@@ -7,6 +7,10 @@ Web3 Security and incident response company
 - connections with law enforcement
 - Hooking in with many different chains and L2s, such as Stacks and EVM chains
 
+# Products
+- zsTIP - [interest form](https://zeroshadow.io/services/threat-intel/)
+- Retainers for incident response/monitoring
+
 # Partnerships and Relationships
 ### Hypernative
 [HyperNative blog: "*Hypernative and zeroShadow Partner to Bring a Complete Security Solution to Web3*"](https://www.hypernative.io/insights/blog/hypernative-and-zeroshadow-partner-to-bring-a-complete-security-solution-to-web3)
@@ -40,3 +44,10 @@ ALEXGO and ZeroShadow are partnering to lead the development of the security and
 ### Open Questions
 - [ ] What is the division of labor with ZeroShadow and Hypernative?
 - [ ] Who else is ZeroShadow interacting with?
+
+# Further reading
+- [ ] 6 best crypto incident response firms -  https://stablecoininsider.org/best-crypto-incident-response-firms/
+	- ZeroShadow is listed as #2 
+
+# Also see
+[[NFP_37]] 

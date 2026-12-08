@@ -109,6 +109,8 @@
 - [ ] https://ratspeak.org/ - decentralized mesh network / encrypted messaging / there's a token
 - [ ] Privacypack.org 
 - [ ] QubesOS
+- [ ] Dig into the [whitehat frontrunning script by pversaccio](https://github.com/pcaversaccio/white-hat-frontrunning) 
+	- [ ] Test it out, make sure it can run on a moment's notice
 
 ### Open Questions
 - [ ] What is Ether.fi?
