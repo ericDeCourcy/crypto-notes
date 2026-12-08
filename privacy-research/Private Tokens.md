@@ -27,7 +27,7 @@
 		- [ ] Went looking for TFHE.sol, and the main result on search engines is a github repo. That appears to be down. But, you can find it on the wayback machine! #TODO figure out why this is down. Maybe it was renamed
 			- [site which is down](https://github.com/zama-ai/fhevm/blob/main/lib/TFHE.sol) 
 			- [same site on the wayback machine hehehehe](https://web.archive.org/web/20250108173829/https://github.com/zama-ai/fhevm/blob/main/lib/TFHE.sol)
-		- Looks like Inco and Zama are working closely together. The `TFHE` i see in their contracts i think comes from Zama, but haven't confirmed it in the code as a dependency. 
+		- Looks like Inco and Zama are working closely together. The `TFHE` i see in their contracts comes from Zama.
 			- [Zama FHEVM library github](https://github.com/zama-ai/fhevm-solidity)
 - [Inco example contracts repo](https://github.com/Inco-fhevm/inco-example-contracts/tree/main/contracts)
 	- Has lots of contracts that seem promising, though not sure how developed they are

@@ -1,5 +1,7 @@
 *FCMP stands for "Full Chain Membership Proofs".*
 
+The [github for the currently-in-development FCMP implementation](https://github.com/seraphis-migration/monero/tree/fcmp%2B%2B-stage) 
+
 FCMP is a fundamental change with how monero transactions work. Monero transactions use [[ring signatures]], which means each output is spent by one of sixteen members in a ring. FCMP gets rid of this and instead monero transactions prove that they spent a UTXO that exists somewhere on the blockchain, without revealing which one.
 
 FCMP relies on ZK-proofs. #TODO understand how those are used better.

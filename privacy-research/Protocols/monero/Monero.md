@@ -5,11 +5,7 @@ One important property of monero is "key images" - these are deterministic messa
 There are likely ways to improve the current state of the [[Comfy]] Dapp, which reveals sender and recipient on every transfer.
 
 ## Dandelion
-- According to [moneroleaks.xyz](https://moneroleaks.xyz/), dandelion transactions are not encrypted and are passed from node-to-node until they are broadcast. 
-	- [ ] #OpenQuestion is it possible to disrupt Dandelion by simply broadcasting all transactions which come to your node? might reduce privacy somewhat
-		- *However, the Dandelion++ protocol has weaknesses, including that is based on probability: a node has a certain percentage chance it will act as a stem node and forward the transaction to just one peer. The rest of the time, it acts as a "fluff node" and broadcasts the transaction to all of its peers. An attacker can exploit this: when he receives a transaction from a peer, he can query other nodes for the transaction id to "find out" if the previous node was in the stem phase or the fluff phase. If, after a delay, no one has the transaction, the attacker knows the transaction is likely still in its "stem phase." That information allows for further analysis: if we are still in the stem phase, then the prior node was definitely not a fluff node. It was either a stem node or the sender, which is data the attacker should not have.*
-			- From moneroleaks.xyz
-		- Seems like a good reason to run a node! 
+[[Dandelion++]] 
 ## Post-quantum resistance
 - This is still a planned feature (as of may 13 2026) 
 - see [this discussion on the monero research lab github](https://github.com/monero-project/research-lab/issues/151#issuecomment-4412416686)  

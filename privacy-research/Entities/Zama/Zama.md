@@ -49,7 +49,7 @@ Claude gave me [this address (`0xcA2E8f1F656CD25C01F05d0b243Ab1ecd4a8ffb6`)](htt
 ## $ZAMA token
 - Lives on ethereum 
 - is a [[LayerZero]] OFT
-	- #TODO what is an OFT?
+	- OFT is LayerZero "Omnichain Fungible Token"
 
 ## Non-EVM chains
 - [[HyperLiquid]]

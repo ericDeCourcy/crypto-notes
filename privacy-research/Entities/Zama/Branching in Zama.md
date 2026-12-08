@@ -12,3 +12,6 @@ highestBid = FHE.select(isAbove, bid, highestBid);
 	- [ ] #OpenQuestion isn't this true of any movement from encrypted to decrypted state? Perhaps not, could just require some signature
 	- [ ] #OpenQuestion is there a good example of this?
 - [ ] #OpenQuestion For branches, is a feasible workaround to do encrypted calculations for both paths, and then to `select` to one of them?
+
+### Error handling
+The "zero-mul lattice" approach. Dunno if this has a name. Basically after every step, conditionally multiply by zero to propogate failures.

@@ -1,0 +1,2 @@
+- Homomorphic
+- Secure monero's amounts in way that doesn't allow double-spending

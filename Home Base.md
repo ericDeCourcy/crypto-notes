@@ -49,7 +49,7 @@ Lets list 10 of the coolest things i learned at devcon
 # Not yet started
 
 ### Not-accepted Devcon talks
-- [ ] Go find those proposals
+- [ ] Go find those proposals #TODO
 
 ### Local AI personal assistant
 - Keeps me organized
