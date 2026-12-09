@@ -1,6 +1,5 @@
 
 For next build phase:
-- add "scam radar" to list of potential deliverables. See if something like this already exists
 - add to India travel report to beware of scammers and always contact reputable companies via Google reviews
 - consider Google review of scam operator. Don't use real name
 - add to India list "signs of scams"
@@ -13,10 +12,21 @@ For next build phase:
 
 Excuses:
 - I don't have enough cash, let me go to the ATM
+	- Don't let them follow you to the ATM
+	- If they do, input the wrong PIN code or discretely disable your credit card so pulling money out doesn't work 
 - I have diarrhea and want to go home
 
 Avoiding scams:
 Don't let your cheap ass hostel or homestay recommend things. Go to a nice hotel and enquire there. 
+If you are going to ask for a recommendation, do so from someone with little incentive to lie to you. Even better, find someone with an incentive to provide you quality information. For example:
+- Bad
+	- random restaurant owner in a tourist town. He will recommend his friend's tour company
+- Neutral 
+	- transient 22 year old working at a hostel. They will be gone in a month. They may have a list of good places, or they may just give you the first thing on google. They don't care if you give a terrible review
+	- Some random person who isn't asking you for money, such as a fellow traveller on a plane. They may mean well, but they haven't done their due-dillegence
+- Good
+	- concierge or clerk at a nice hotel; they would be very upset if a negative review with their name associated with it came up
+	- 
 
 Check Google reviews before you hand over money
 
