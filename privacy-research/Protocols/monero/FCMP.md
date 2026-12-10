@@ -33,6 +33,10 @@ According to [this blog post on getmonero.org from april 2024](https://www.getmo
 - Allows for transaction chaining better than ring signatures. This could enable rollups in the future
 # Features
 
+## Curve Agnostic
+
+FCMP++ is "curve agnostic"
+
 ## Linkability Tags
 Analogous to key images in ring signatures - these are unique and deterministic per UTXO. So double-spends can be easily detected
 
