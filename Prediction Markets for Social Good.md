@@ -17,8 +17,8 @@ For example, one could create a prediction market where one outcome is deemed "g
 
 Then, depending on who you are, taking either side of the trade can encourage net positive outcomes. For example
 - You may bet $1M on "yes", then donate the $10000 yourself, securing a profit and still providing donations to the food bank
-- You may be the food bank, and you can take positions in "no" which cost less than the difference between $10,000 and your current donation level. For example, if current donations sit at $5,000, you spend $2,000 on "no" bets, and in either case you win (either you recieve $5000 in donations, or you win money on that $2000)
-- You may be a random individual placing bets on either "yes" or "no", drawing more attention to the donation level at the food bank. If you take "no", you make the "yes" side more attractive, potentially attracting more donations. If you take "yes", you may be incentivized to make a small donation. Because donations are irreversible, added attention on the donation pool is likely to attract some donations which would not have happened before.
+- You may be the food bank, and you can take positions in "no" which cost less than the difference between $10,000 and your current donation level. For example, if current donations sit at $5,000, you spend $2,000 on "no" bets, and in either case you guarantee some funding (either you recieve $5000 in donations, or you win money on that $2000). This is just a hedge, so it means if you DO get donations, you'll get less. But this way you pretty much get at least $2000
+- You may draw more attention to the market and potentially attracting more donations. If you take "yes", you may be incentivized to make a small donation. Because donations are irreversible, added attention on the donation pool is likely to attract some funding regardless.
 
 # Futarchy betting
 From my dear friend, Claude: *Gitcoin and Filecoin ran a futarchy experiment for retroactive public goods funding. Anyone familiar with Filecoin's ecosystem could bet on project outcomes, rather than relying only on badgeholders' decisions*
@@ -60,13 +60,24 @@ I can't define it well yet, but there's something about "incentive alignment" he
 # Robin Hanson's model (kinda) applied to charity
 #TODO this isn't a good representation of his model. His system is way more complicated. This is loosely based on his idea.
 
-The actual model is described, briefly, [here](https://forum.effectivealtruism.org/posts/ijohdoDbPvdeXMpiz/summary-and-takeaways-hanson-s-shall-we-vote-on-values-but), in the "how futarchy markets" work section
+The model is described, briefly, [here](https://forum.effectivealtruism.org/posts/ijohdoDbPvdeXMpiz/summary-and-takeaways-hanson-s-shall-we-vote-on-values-but), in the "how futarchy markets" work section
 
-The "vote on values, bet on beliefs" model is what hanson proposed
+The "vote on values, bet on beliefs" model is what hanson proposed.
 
-Basically, come up with some measure. Vote that measure into approval. Once the measure is well defined, create a scoring metric and vote on whether that metric will be hit. If the betters bet that it will work above some threshold, it is implemented.
+- First a vote sets the welfare measure. For example total number of meals distributed at a food bank. Everyone picks a "good" outcome collectively
+- Then policies are proposed ("should we redirect wasted food to the food bank?")
+- Then you can buy a bond based on your belief. You bet policy X will be successful, and result in more meals at the food bank, you get paid out. You can take the other side of the bet, and bet that policy X will be bad for the welfare metric (less meals at a food bank).
+- The government or entity issuing the asset examines the market and implements policies that are clearly favored. If the policy isn't favored, it is not implemented, and everyone is refunded their money.
 
-This can help with efficient allocation of existing capital in the case of a charity. For example, they have 10 potential projects which they may do per year. First vote on the top 5, then allow betting on which are the most sure-to-be-sucessful to identify the top 2. This might be more effective with limited resources, and it *offloads the burden of management in making a choice*. Basically, the market does the feasibility study for you.
+
+- #TODO Is it possible to align the success of the bond with the asset? For example bonds of companies who stand to benefit from that same welfare measure outcomes already. For example, electric car sales being a proxy for human development index. Or pollution reductions and costs to state for healcare. Electric car company or other company creates stock bonds conditional on policies leading to more sales being implemented.
+	- Is it possible for enough money to be extracted via trading fees that it would still attract betters? 1% of 1M is only 10K. #TODO
+	- #TODO what are some companies that are aligned with social good?
+
+
+This can help with efficient allocation of existing capital in the case of a charity. For example, they have 10 potential projects which they may do per year. First vote on the top 5, then allow betting on which are the most likely to increase the measure of welfare compared to just doing nothing (*sometimes* a proxy for societal success) to identify the top 2. Then do them.
+
+This might be more effective with limited resources, and it *offloads the burden of management in making a choice*. Basically, the market does the feasibility study for you. 
 
 
 
@@ -91,3 +102,7 @@ An alternative, which needs exploration ( #TODO) is the idea of gifting predicti
 - [ ] Impact markets may incentivize predictable net-negative projects: https://forum.effectivealtruism.org/posts/74rz7b8fztCsKotL6/impact-markets-may-incentivize-predictably-net-negative
 - [ ] How one bond introduced a new way to mobilize private capital: https://www.worldbank.org/en/news/feature/2026/04/01/five-years-on-how-one-bond-introduced-a-new-way-to-mobilize-private-capital
 - [ ] ["**Resolving the Filecoin RetroPGF Round 2 Prediction Markets: Lessons Learned**" google doc](https://docs.google.com/document/d/1rF-yAxWspDQLqPlOWVlra6d2POhr3EBlJR6I5o90sAY/edit?tab=t.0) 
+
+# Thinking paths
+- [ ] List all of the described attributes of all prediction markets i can think of and locate commonalities and ideate. 
+- [ ] try to combine two properties into a real world idea. Then try to add another property in, in a synergistic way. add another and another. 
