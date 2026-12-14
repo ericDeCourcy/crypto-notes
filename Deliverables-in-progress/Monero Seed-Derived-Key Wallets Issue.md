@@ -112,7 +112,6 @@ The author believes the severity here is *Low* due to the unlikely nature of a s
 - It seems likely for now that a single key reversal attack takes minimally a few days, and probably closer to a few months. However the nature of the attack is unknown. **This is pure speculation on part of the author and should not be assumed as fact**.
 - It should be noted that this mitigation **Still does not protect your funds from ECDLP solvers**. It simply sets up your funds to be rescued more easily should a widespread attack be recognized.
 - Moving funds is low risk, but not zero risk
-- To minimize risk of other wallets' poor implementation, consider splitting funds across multiple wallets. This does increase the chances of *some* loss of funds, in the case that one of the wallets has a bug. But it lowers the chances of *total* loss of funds.
 - Given the fact that the current Monero gui has a working seed-derived private key mechanism on the `master` branch, it seems likely this will soon be merged into a release version. For many users, it may be simpler to wait until this release occurs, and move funds into a newly generated wallet within the updated version of `monero-wallet-cli`/`monero-wallet-gui`/`monero-wallet-rpc`
 - In the event someone loses their funds, it may be difficult to prove the wallet fund owner didn't just send his own funds to himself and claim to be robbed by a powerful adversary. In this case they could potentially sell their own coins before a rollback 
 
