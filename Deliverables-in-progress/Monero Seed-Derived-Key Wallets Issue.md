@@ -1,4 +1,4 @@
-Monero Seed-Derived Key Wallets issue
+Proof of seed not possible with default Monero wallets
 
 # Summary
 
