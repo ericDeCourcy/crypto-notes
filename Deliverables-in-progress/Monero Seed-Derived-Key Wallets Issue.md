@@ -1,3 +1,5 @@
+Monero Seed-Derived Key Wallets issue
+
 # Summary
 
 _A claim was made that "seed phrase\[s\] created with the default Monero wallet \[are not\] quantum-safe. Move your funds now." This claim comes from [issue #169 of the `monero-project/research-lab` GitHub repo](https://github.com/monero-project/research-lab/issues/169)._
@@ -124,4 +126,7 @@ The author believes the severity here is *Low* due to the unlikely nature of a s
 # References
 - `monero-project/research-lab` GitHub repo [issue #169](https://github.com/monero-project/research-lab/issues/169) 
 - [NSA Press Release - "*NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems*"](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) 
-- [Filippo Valsorda's reading of the NSA advisory](https://words.filippo.io/nsa-advisory/)  
+- [Filippo Valsorda's reading of the NSA advisory](https://words.filippo.io/nsa-advisory/)
+- ["Protecting Quantum Procrastinators with Lifted Signatures: a
+Case Study in Cryptocurrencies"](https://arxiv.org/pdf/2303.06754)
+- ["Proof of seed" whitepaper](https://proofofseed.org/whitepaper.pdf)
