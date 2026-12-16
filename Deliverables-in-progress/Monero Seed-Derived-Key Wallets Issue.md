@@ -1,14 +1,16 @@
+Proof of seed not possible with default Monero wallets
+
 # Summary
 
-A claim was made that "seed phrase\[s\] created with the default Monero wallet \[are not\] quantum-safe. Move your funds now." This claim comes from [issue #169 of the `monero-project/research-lab` GitHub repo](https://github.com/monero-project/research-lab/issues/169)
+_A claim was made that "seed phrase\[s\] created with the default Monero wallet \[are not\] quantum-safe. Move your funds now." This claim comes from [issue #169 of the `monero-project/research-lab` GitHub repo](https://github.com/monero-project/research-lab/issues/169)._
 
-The crux of the claim is that unlike other wallets, the default Monero wallet (monero-gui, monero-cli, etc) are vulnerable to a hack which obtains the private key, after recent announcements of weaknesses in elliptic curve cryptography. 
+_The default Monero wallet (monero-gui, monero-cli, etc) does not separate the private key and the seed phrase. The two values are equal, while other wallets hash the seed phrase to get the private key. After [recent announcements regarding weaknesses in elliptic curve cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) there's now a fear that private keys could be computed by an attacker. There is an argument that the default monero wallets are vulnerable to a hack which obtains the private key, and will not be able to recover funds by "proof of seed phrase" which the other wallets can do._
 
 For some wallets, the private key is *derived from the seed phrase* via hashing. In the Monero default wallet this is not true; *the seed phrase is the private key*. 
 
 It seems likely that soon, a powerful computer will be able to compute private keys from public keys. However, it seems unlikely that this computer would also be able to compute the seed phrase from a private key. 
 
-In the case of widespread hacks, Monero *could* implement a requirement to prove ownership of the *seed phrase*. This would allow owners of some wallets to rescue their funds. These wallets are the ones where the seed phrase is not equal to the private key. However, users with the current default Monero wallet would NOT be able to do so, rendering their funds not rescuable.
+In the case of widespread hacks, Monero *could* require users to prove ownership of their *seed phrase* instead of their private key. It is believed that a powerful computer cannot reverse the hashing that converts a seed phrase into a private key, so this would allow owners of some wallets to rescue their funds. This is possible for many wallets, however, users with the current default Monero wallet would NOT be able to do so, rendering their funds not rescuable.
 
 Thus the issue relies on some conditions:
 - A powerful computer must reverse the public key computation to obtain private keys.
@@ -17,30 +19,15 @@ Thus the issue relies on some conditions:
 - The Monero chain must be frozen or rolled back to prevent fund movement and triage the attack.
 - The Monero community must agree to a proof-of-seed recovery mechanism
 
-If these conditions are met, then, basically, this issue matters. 
+If these conditions are met, then anyone who did not move their funds to a derived-key wallet (where the key is _derived from_ the seed) would be very sad. 
 
 The mitigation for this attack seems simple and low-cost; move your funds to a different wallet. But it should it should be noted that this appears to be a protection against a relatively improbable sequence of events, and that moving funds "just to be safe" may incur user error leading to loss of funds. Also note that the mitigation simply makes it *possible to rescue your funds more easily* in the event you are hacked, it does not prevent hacks.
 
-# The issue
-With the [current news from the NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/), speculation has arisen that there is a classical method to solve the Elliptic Curve Discrete Log Problem (ECDLP) relatively quickly, which effectively means *Monero private keys can be computed by a powerful computer given a known public address*.  
-
-Once an attacker has the private key to your account, they are able to spend your funds.
-
-In the event that an ECDLP Solver is created, for certain Monero wallets it could derive your seed phrase. With others, it could not. Note that here, "private key" and "seed phrase" are not the same, which is the basis of the underlying issue.
-
-Some wallets hash the seed phrase to obtain the private key, while the basic Monero GUI wallet does not and instead directly encodes the seed phrase for use as the private key.
-
-If an ECDLP solver is able to compute private keys from public keys, then the rightful owners of funds will not be able to distinguish themselves from an attacker, as both the attacker and the rightful owner will have the private keys to the account.
-
-Thus, the potential remedy for proving that you own the funds, is to prove, through some method like a zero-knowledge proof, that you also possess *the seed phrase* for those funds. This is a *proposed solution to a potential future problem*. The reason this works is that an ECDLP solver is not likely to be able to compute the seed phrase, only the private key.
-
-The proposed solution is thus to migrate funds from wallets where the seed phrase is the private key, to wallets where the private key is derived from the seed phrase (called "seed-derived keys" here). This will allow, in the future, for proving ownership of funds if it becomes easy for an attacker to compute your private key.
-
-# Derived-key wallets
+# Status of different wallets
 
 Some wallets derive a private key from a seed phrase, and some do not. The belief is that derived-key wallets are "safer".
 
-These are the wallets using derived-keys, and their method of key-derivation as explained by [GitHub user `perfect-daemon` in issue #169](https://github.com/monero-project/research-lab/issues/169). For the layman, these can be considered "safer" wallets. Note that more bits of protection means a wallet is safer.
+**These are the wallets using derived-keys** and their method of key-derivation as explained by [GitHub user `perfect-daemon` in issue #169](https://github.com/monero-project/research-lab/issues/169). Basically, these can be considered "safer" wallets. Note that more bits of protection means a wallet is safer.
 
 | Wallet                                                                                                                 | Bits of protection | Derivation method                    |
 | ---------------------------------------------------------------------------------------------------------------------- | ------------------ | ------------------------------------ |
@@ -58,7 +45,7 @@ These are the wallets using derived-keys, and their method of key-derivation as 
 
 \**See [[#"Released" versus "master" Monero default wallets]]* 
 
-The current released versions of the Monero default wallets are considered **unsafe** against this vulnerability:
+The current released versions of the Monero default wallets are considered **UNSAFE** against this vulnerability:
 
 - `monero-wallet-gui`
 - `monero-wallet-cli`
@@ -93,6 +80,7 @@ When the proper fix for an exploit hinges on multiple conditionals it becomes ha
 # The Damage
 
 Loss of funds of entire accounts. Potentially all private keys with exposed public addresses could be compromised, though it should be noted that this sort of attack is likely limited by time and resources of the attacker. This probably means that private keys will be slowly computed, one after the other, rather than all computed in a single instant.
+
 # The recommended Mitigation
 
 Move Monero funds from wallets which do not implement seed-derived keys to new wallets which do implement seed-derived keys.
@@ -114,7 +102,7 @@ There are a few risks from implementing mitigation
 
 **Overall the risks are deemed "*Low*" for migrating funds to a new wallet**
 
-The greatest risk is choosing a reputable wallet to move your funds to, so do some research and perform small test transactions before moving your entire amount.
+The greatest risk is likely losing funds transferring to the wrong address, so do some research and perform small test transactions before moving your entire amount.
 
 # Severity
 
@@ -126,16 +114,19 @@ The author believes the severity here is *Low* due to the unlikely nature of a s
 - It seems likely for now that a single key reversal attack takes minimally a few days, and probably closer to a few months. However the nature of the attack is unknown. **This is pure speculation on part of the author and should not be assumed as fact**.
 - It should be noted that this mitigation **Still does not protect your funds from ECDLP solvers**. It simply sets up your funds to be rescued more easily should a widespread attack be recognized.
 - Moving funds is low risk, but not zero risk
-- To minimize risk of other wallets' poor implementation, consider splitting funds across multiple wallets. This does increase the chances of *some* loss of funds, in the case that one of the wallets has a bug. But it lowers the chances of *total* loss of funds.
 - Given the fact that the current Monero gui has a working seed-derived private key mechanism on the `master` branch, it seems likely this will soon be merged into a release version. For many users, it may be simpler to wait until this release occurs, and move funds into a newly generated wallet within the updated version of `monero-wallet-cli`/`monero-wallet-gui`/`monero-wallet-rpc`
+- In the event someone loses their funds, it may be difficult to prove the wallet fund owner didn't just send his own funds to himself and claim to be robbed by a powerful adversary. In this case they could potentially sell their own coins before a rollback 
+
 
 # Important Terms
 - **Legacy Account** - This is how non-seed-derived-key wallets are referred to within the official Monero wallet. In the master branch on GitHub, non-seed-derived-key wallets can be generated with the `--use-legacy-seed` command, but otherwise the master version (likely to be *some future release version*) will generate seed-derived-key wallets.
-- **ECDLP** - Elliptic Curve Discrete Logarithm Problem. This is what makes it difficult to compute a private key from a public key. If solved by a powerful adversary, that adversary might be able to derive private keys from public keys. 
 - **Default monero wallet** - Any of the three wallets `monero-wallet-gui`, `monero-wallet-cli` and `monero-wallet-rpc`. These are the wallets downloadable from `getmonero.org`
 - **"on master"** - refers to wallet software in development, on the "master" branch of the wallet GitHub repo. These are not the same as "release versions", which are finalized code. 
 
 # References
 - `monero-project/research-lab` GitHub repo [issue #169](https://github.com/monero-project/research-lab/issues/169) 
 - [NSA Press Release - "*NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems*"](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) 
-- [Filippo Valsorda's reading of the NSA advisory](https://words.filippo.io/nsa-advisory/)  
+- [Filippo Valsorda's reading of the NSA advisory](https://words.filippo.io/nsa-advisory/)
+- ["Protecting Quantum Procrastinators with Lifted Signatures: a
+Case Study in Cryptocurrencies"](https://arxiv.org/pdf/2303.06754)
+- ["Proof of seed" whitepaper](https://proofofseed.org/whitepaper.pdf)
