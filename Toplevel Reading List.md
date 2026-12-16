@@ -112,6 +112,9 @@
 - [ ] Dig into the [whitehat frontrunning script by pversaccio](https://github.com/pcaversaccio/white-hat-frontrunning) 
 	- [ ] Test it out, make sure it can run on a moment's notice
 - [ ] https://anonchange.com/
+- [ ] What is "share or perish" - monero
+- [ ] https://github.com/okcontract/okevm
+	- Supposedly this "kills foundry" (as per one of its creators on twitter)
 
 ### Open Questions
 - [ ] What is Ether.fi?
@@ -126,3 +129,6 @@
 - [ ] Whats up with the makerdao sky upgrade? Haven't been following
 - [ ] As of june 2026, looks like sUSD (synthetix) has depegged substantially. WTF happened?
 - [ ] Get involved with kohaku
+
+# Private Reading list
+[[NFP_39]] 
