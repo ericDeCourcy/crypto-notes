@@ -1,3 +1,17 @@
+
+# Increasing Curve Size
+
+As of December 2026 there is a planned increase to larger curves - 383 bit curves - along with the upgrade to FCMP
+
+There is a [monero 383 bit curve spec written by tevador](https://gist.github.com/tevador/78a590c417eb40005f2264957035363a) published on December 15 2026. It apparently includes a "simplified Jamtis" version as well - detailed [in the Jamtis-383 draft by Tevador](https://gist.github.com/tevador/8fc1e47ef9bce264a614fad71e335801).
+
+## "New elliptic curves for Monero" by Tevador
+See [[Monero-383]] 
+
+## piconero.tech 
+
+There's a site - https://www.piconero.tech/ - which currently has a roadmap for the 383 bit curve implementation. Wonderful resource
+
 # Tech features
 ## Key Images
 One important property of monero is "key images" - these are deterministic messages that are non-back-computable. Basically when a UTXO is spent, a "key image" is generated. There is only one key image for each UTXO, but it cannot be linked to the UTXO (except by the UTXO owner). The result is that the network can scan for a matching key image to prevent double-spends.
@@ -9,7 +23,7 @@ There are likely ways to improve the current state of the [[Comfy]] Dapp, which 
 ## Post-quantum resistance
 - This is still a planned feature (as of may 13 2026) 
 - see [this discussion on the monero research lab github](https://github.com/monero-project/research-lab/issues/151#issuecomment-4412416686)  
-- CARROT includes some improvements to quantum resistance, such that quantum enabled adversaries will not be able to construct transaction graphs as easily
+- [[CARROT]] includes some improvements to quantum resistance, such that quantum enabled adversaries will not be able to construct transaction graphs as easily
 	- based on [this comment](https://github.com/monero-project/research-lab/issues/151#issue-3548827396), it appears that the added difficulty here stems from how public keys are concealed.
 ```
 However, if a QEA learns just one wallet address, they can deanonymize a large portion of the wallet's transaction history, including:
@@ -17,6 +31,8 @@ However, if a QEA learns just one wallet address, they can deanonymize a large p
 1. All incoming external enotes with their amounts.
 2. In some cases, the spends of such enotes (this requires at least 2 enotes received to the same wallet address to be spent).
 ```
+
+
 
 ## Jamtis
 * Looks like the point of Jamtis is to provide post-quantum protection (see  [this comment](https://github.com/monero-project/research-lab/issues/151#issue-3548827396) on github)

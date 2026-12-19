@@ -29,22 +29,6 @@ See [[Physical Crypto Bills]]
 ### burner wallet multisig
 - [ ] Define better how this differs from other wallets and what the goal specifically is
 
-### Devcon summary tweets
-Lets list 10 of the coolest things i learned at devcon
-#TODO 
-1. dabao board and the crossbar wallet - hadn't heard of this before
-	1. its got the IRIS thing
-	2. Its crazy expensive for the card rn
-	3. Include links to the slides
-2. Unicef fundraising...?
-3. One-time-use addresses - how does this relate to XMR btw?
-4. Decentralized github
-5. Freedom browser
-6. Paid ZEC shills were out and about
-
-- [ ] Check out [[Devcon VIII - Mumbai]] for refresher
-- [ ] Check out the talk recordings on youtube.
-	- [ ] Go over the list of titles and get some vibes for what the big narratives were
 
 # Not yet started
 

@@ -51,7 +51,7 @@ As of Nov 27, 2026, there is the Beta v3 Stressnet where FCMP is being tested. B
 
 # See also
 [[Seraphis]] 
-[[Carrot]] 
+[[CARROT]] 
 [[Monero]] 
 [[Elliptic Curves]]
 # Links

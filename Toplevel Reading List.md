@@ -115,6 +115,9 @@
 - [ ] What is "share or perish" - monero
 - [ ] https://github.com/okcontract/okevm
 	- Supposedly this "kills foundry" (as per one of its creators on twitter)
+- [ ] Freedom browser - learned about this at [[Devcon VIII - Mumbai]]
+- [ ] https://www.piconero.tech/ - roadmap of monero 383 upgrade
+- [ ] https://xkcd.com/3338/
 
 ### Open Questions
 - [ ] What is Ether.fi?

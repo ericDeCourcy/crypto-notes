@@ -28,6 +28,19 @@ Also note that there's a solution at `y=3`, because `2*3*3 = 18` and `18 mod(5) 
 
 Curve cycles are sets of elliptic curves where each curve's **group order** equals the size of the next curve's **base field**. This causes the last curve to loop back to the first
 
+# Math operations
+## Addition
+
+When you add two points together, the sum is wherever a line drawn between both points intersects the curve for a third time, reflected across the x axis.
+
+For the SAME Point added to itself (point doubling) the tangent line of the curve at that point is used, and the next curve intersection, reflected across the x axis, is the sum.
+
+
+
+## Division
+
+#TODO explain this and the others as well
+
 
 # FCMP
 *See [[FCMP]]*
@@ -38,11 +51,14 @@ Current design (December 2026) relies on the Helios and Selene curves
 
 # Terms
 - **Base Field**: the set of numbers that point coordinates can come from in an elliptic curve. For example, all integers, mod some prime `p`, is the Base Field (this is typically true for real-world ECDSA).
-- **Group order**: How many points are in the group formed on the curve.
+- **Group order**: How many points are in the group formed on the curve. The number of valid points for a given curve 
 - **Hasse's Theorem:** says that group order is within `2*sqrt(p)` of `p+1`.
 - **Prime Field:** A set composed of only the integers 0 to `p-1` where p is some prime. These are the base fields for the ECDSA algorithms in crpyto, generally
 - **Prime Curve:** A curve where the base field is a ***prime field***.
 - **Twist:** A curve defined by multiplying the `y^2` parameter of some curve by a constant, `d`, where `d` is not a square mod P ( #TODO check this definition). We can call this curve a "twisted curve of" the original curve
+- **Torsion:** A point `T` has torsion if `nT = O`, where `n` is small ( #TODO how is small defined?) and `O` is the identity
+- **Identity point:** Used a lot in operations within curves. The identity point in Weierstrass curves is a specially defined point "at infinity", while edwards curves have an identity at (0,1).
+- **Birationality:** curves are birational if their inputs can be mapped between each other #TODO better definition
 
 # Open Questions
 - [x] What is group order and what is base field? Whats the difference
